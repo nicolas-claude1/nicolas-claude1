@@ -4,7 +4,6 @@
 Focused on backend architecture, low-level systems, bloat-free software and optimization.
 I also enjoy building with AI agents.
 
-> My entire OS uses less RAM than your "Hello World" Electron app
 
 ## 📈 GitHub Stats
 
