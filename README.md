@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Nicolas 👋
 
-<!--
-**nicolas-claude1/nicolas-claude1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CS Student @ IUT Nancy-Charlemagne.**
+Focused on backend architecture, low-level systems, bloat-free software and optimization.
+I also enjoy building with AI agents.
 
-Here are some ideas to get you started:
+> My entire OS uses less RAM than your "Hello World" Electron app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicolas-claude1&theme=github_dark" alt="Profile details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicolas-claude1&theme=github_dark" alt="GitHub stats" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nicolas-claude1&theme=github_dark" alt="Top languages by commit" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nicolas-claude1&theme=github-dark-blue" alt="GitHub streak" />
+</p>
